@@ -1,4 +1,4 @@
-package main.java.examen.ara.andres.beans;
+package examen.ara.andres.beans;
 
 import java.util.Date;
 
@@ -8,26 +8,28 @@ public class Muestras_Forenses {
     private String Nombre;
     private String Tipo_Muestra;
     private Date Fecha_Recogida;
-    private double temperaturaMaxima;
+    private String Estado_Custodia;
     private String autorExamen;
+    private Informes_Foreneses informe;
+    private Centro_Forense centro;
 
     public Muestras_Forenses() {
     }
 
-    public Muestras_Forenses(String Nombre, String Tipo_Muestra, Date Fecha_Recogida, double temperaturaMaxima) {
+    public Muestras_Forenses(String Nombre, String Tipo_Muestra, Date Fecha_Recogida, String Estado_Custodia) {
         this.Nombre = Nombre;
         this.Tipo_Muestra = Tipo_Muestra;
         this.Fecha_Recogida = Fecha_Recogida;
-        this.temperaturaMaxima = temperaturaMaxima;
-        this.autorExamen = "ALBERTO_HERNANDEZ_DAM2";
+        this.Estado_Custodia = Estado_Custodia;
+        this.autorExamen = "Ara Andrés";
     }
 
-    public Muestras_Forenses(int id, String Nombre, String Tipo_Muestra, Date Fecha_Recogida, double temperaturaMaxima, String autorExamen) {
+    public Muestras_Forenses(int id, String Nombre, String Tipo_Muestra, Date Fecha_Recogida, String Estado_Custodia, String autorExamen) {
         this.id = id;
         this.Nombre = Nombre;
         this.Tipo_Muestra = Tipo_Muestra;
         this.Fecha_Recogida = Fecha_Recogida;
-        this.temperaturaMaxima = temperaturaMaxima;
+        this.Estado_Custodia = Estado_Custodia;
         this.autorExamen = autorExamen;
     }
 
@@ -64,12 +66,12 @@ public class Muestras_Forenses {
         this.Fecha_Recogida = Fecha_Recogida;
     }
 
-    public double getTemperaturaMaxima() {
-        return temperaturaMaxima;
+    public String getEstado_Custodia() {
+        return Estado_Custodia;
     }
 
-    public void setTemperaturaMaxima(double temperaturaMaxima) {
-        this.temperaturaMaxima = temperaturaMaxima;
+    public void setEstado_Custodia(String Estado_Custodia) {
+        this.Estado_Custodia = Estado_Custodia;
     }
 
     public String getAutorExamen() {
@@ -87,7 +89,7 @@ public class Muestras_Forenses {
                 ", Nombre='" + Nombre + '\''  +
                 ", Tipo_Muestra='" + Tipo_Muestra + '\'' +
                 ", Fecha_Recogida=" + Fecha_Recogida +
-                ", temperaturaMaxima=" + temperaturaMaxima +
+                ", Estado_Custodia='" + Estado_Custodia + '\'' +
                 ", autorExamen='" + autorExamen + '\'' +
                 '}';
     }

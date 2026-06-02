@@ -1,0 +1,10 @@
+PREGUNTA 1
+
+Explica cómo funciona la relación 1:N entre CentroForense y MuestraForense tanto en SQL como en Java.
+
+EN SQL:
+La tabla Centro_FORENSES(1) tiene una primary ID (ID SERIAL) que la identifica y la tabla MUESTRA_FORENSES tiene una foreign key (CENTRO_FORENSE_ID) que hace referencia a la ID de centros FORENSES.
+De esta forma un solo Centro puede tener relacionadas muchas MuestrasForenses y una MuestraForense solo le puede pertenencer a un centro.
+
+EN JAVA
+En java no existen las Foreign key por tanto las relaciones se hacer llamando al objeto.

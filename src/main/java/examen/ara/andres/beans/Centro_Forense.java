@@ -1,4 +1,4 @@
-package main.java.examen.ara.andres.beans;
+package examen.ara.andres.beans;
 
 import java.time.LocalDate;
 
