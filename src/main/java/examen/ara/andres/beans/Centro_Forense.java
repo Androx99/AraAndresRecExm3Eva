@@ -1,3 +1,14 @@
+/*
+=========================================
+AUTOR: Ara Andrés
+GRUPO: DAM2
+EXAMEN JDBC AWS RDS
+FECHA: 28/05/2026
+=========================================
+*/
+
+
+
 package examen.ara.andres.beans;
 
 import java.time.LocalDate;

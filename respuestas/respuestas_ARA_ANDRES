@@ -7,4 +7,19 @@ La tabla Centro_FORENSES(1) tiene una primary ID (ID SERIAL) que la identifica y
 De esta forma un solo Centro puede tener relacionadas muchas MuestrasForenses y una MuestraForense solo le puede pertenencer a un centro.
 
 EN JAVA
-En java no existen las Foreign key por tanto las relaciones se hacer llamando al objeto.
+En java no existen las Foreign key por tanto las relaciones se hacer llamando al objeto. En este caso las MuestrasForenses tienen un una agencia asociada en su "bean" que llama a un  objeto Centro_Forense para crear esta relacion
+
+PREGUNTA 2
+
+Explica por qué en Java utilizamos:
+private CentroForense centro;
+y no:
+private int centroId;
+
+Porqie en este caso trabajamos con metodologia de java objetos lo cual nos permite realizar acciones asociadas al objeto de forma mas fluida por ejemplo MuestraForense.Informe.getId(). Ademas esto nos permite que en caso de querer cambiar ese centroId en un futuro no de error y facilita obtener la informacion del objeto.
+
+PREGUNTA 3
+
+Explica qué ventaja aporta PreparedStatement frente a concatenar SQL manualmente.
+
+PreparedStatement nos permite evitar inyecciones SQL ya que nos permite controlar los datos que entran, da mejor rendimiento ya que cuando enviamos una consulta estructurada con `?`, el motor de la base de datos analiza la sintaxis, compila el query y genera un plan organizado optimizado, guardandolo en cache. Y ademas se asegura de que los Tipos de Datos son acordes evitando errores de sintaxis.
